@@ -1,0 +1,19 @@
+{
+  "module": "PrivateKeyImport_Sweeping",
+  "endpoint": "/wallet/sweep_broadcast",
+  "security_note_critical": "La clé privée est traitée UNIQUEMENT côté client pour la signature et est purgée immédiatement après.",
+  "client_ui_prompt": "WARNING: L'importation par clé privée est à haut risque. Entrez votre clé privée UNIQUEMENT si vous comprenez les risques. Elle ne sera utilisée que pour signer une transaction de transfert vers votre compte bc1oxNodex et ne sera JAMAIS stockée.",
+  "request_schema": {
+    "UserID": {"type": "string", "required": true, "note": "Doit avoir KYC Level Tier3"},
+    "SourceAddress": {"type": "string", "required": true},
+    "FeeRateSatsPerByte": {"type": "number", "required": true, "note": "Tarif des frais pour la diffusion rapide."},
+    "SignedTransactionHex": {"type": "string", "required": true, "note": "Transaction complète, signée côté client avec la clé privée de l'utilisateur."}
+  },
+  "server_processing_steps": [
+    "1. **KYC_SWEEP_CHECK**: Vérification stricte que UserID est 'Tier3_Full_Verification'.",
+    "2. **AML_ADDRESS_SCAN**: Soumission de SourceAddress à un service de 'Chain Analysis'. Si le score de risque est élevé (ex: > 70/100), refuser la transaction avec un message générique de 'Problème de service'.",
+    "3. **TRANSACTION_BROADCAST**: Diffusion de SignedTransactionHex au réseau Bitcoin.",
+    "4. **AUDIT_LOG**: Enregistrement de SourceAddress, UserID, IP, et du résultat dans les journaux LCB-FT (sans enregistrer la clé privée).",
+    "5. **ALERT_RISK**: Si la valeur dépasse le seuil ou si le score de risque est 'Medium', générer une alerte AML (voir AMLAlertSchema) pour une révision manuelle."
+  ]
+}

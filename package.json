@@ -1,0 +1,25 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Plateforme sécurisée de conversion d'actifs numériques (Bitcoin) avec conformité LCB-FT/RGPD et fonction d'importation par clé privée (sweeping).",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dou20250/bc1oxnodex.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dou20250/bc1oxnodex/issues"
+  },
+  "homepage": "https://github.com/Dou20250/bc1oxnodex#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

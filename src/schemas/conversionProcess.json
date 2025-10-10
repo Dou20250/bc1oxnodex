@@ -1,0 +1,20 @@
+{
+  "module": "Conversion",
+  "endpoint": "/trade/execute",
+  "description": "Requête utilisateur pour convertir des Bitcoins détenus sur le compte bc1oxNodex en monnaie fiduciaire.",
+  "request_schema": {
+    "UserID": {"type": "string", "required": true},
+    "SourceWalletID": {"type": "string", "required": true, "note": "Portefeuille interne de bc1oxNodex"},
+    "AmountBTC": {"type": "number", "required": true, "min": 0.0001},
+    "TargetCurrency": {"type": "enum", "values": ["EUR", "USD", "CHF"], "required": true},
+    "DestinationAccount": {"type": "string", "required": true, "note": "RIB/IBAN/Compte bancaire fiat de sortie"},
+    "SecurityToken": {"type": "string", "required": true, "note": "Code MFA/OTP de l'utilisateur"}
+  },
+  "processing_logic": [
+    "1. **AUTH**: Vérification du SecurityToken (MFA).",
+    "2. **KYC_CHECK**: Vérification que UserID a au moins le niveau 'Tier2_ID_Proof'.",
+    "3. **AML_CHECK**: Comparaison de AmountBTC x Taux_Courant_USD avec aml_transaction_threshold_usd.",
+    "4. **ALERT**: Si le seuil AML est dépassé, placer la transaction en statut 'Pending' et générer une alerte AML.",
+    "5. **EXECUTION**: Verrouillage des fonds, exécution du taux et initiation du virement bancaire sécurisé."
+  ]
+}

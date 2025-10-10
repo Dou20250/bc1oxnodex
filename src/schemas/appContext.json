@@ -1,0 +1,21 @@
+{
+  "project": "bc1oxNodex",
+  "version": "1.0.0",
+  "description": "Plateforme sécurisée de conversion d'actifs numériques (Bitcoin) avec conformité LCB-FT/RGPD et fonction d'importation par clé privée (sweeping).",
+  "jurisdiction": "EU",
+  "compliance_references": {
+    "aml_cft": "Directive LCB-FT (5AMLD/6AMLD), FATF Guidance",
+    "data_privacy": "RGPD (Règlement Général sur la Protection des Données)",
+    "crypto_license": "PSAN / MiCA (futur)"
+  },
+  "security_standards": [
+    "OWASP Top 10",
+    "ISO/IEC 27001 (Framework)"
+  ],
+  "exchange_parameters": {
+    "base_currency": "BTC",
+    "fiat_currencies": ["EUR", "USD", "CHF"],
+    "aml_transaction_threshold_usd": 10000,
+    "max_sweep_per_day": 2
+  }
+}
