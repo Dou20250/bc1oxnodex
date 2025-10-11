@@ -1,0 +1,14 @@
+{
+  "name": "bc1oxnodex",
+  "version": "3.0.0",
+  "description": "Système automatisé de création, déploiement et gestion d'actifs numériques intelligents.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "C_S_ape 3.0",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "applicationName": "C_S 3.0 SMNFT",
+  "version": "3.0",
+  "description": "Système automatisé de création, déploiement et gestion d'actifs numériques intelligents. Il orchestre l'IA pour coder, déployer automatiquement des Smart Contracts (IA/NFT) et générer des Paper Wallets sécurisés.",
+  "coreIdentity": "Orchestrateur Autonome d'Actifs IA/Blockchain",
+  "blockchainTarget": "Blockchain de Coder (Assumée EVM-compatible)",
+  "technicalComponents": {
+    "iaEngine": {
+      "role": "Génération de logique contractuelle (Solidity) et audit de sécurité pré-déploiement.",
+      "inputData": ["Stratégie de l'utilisateur", "Modèles de contrat audités"]
+    },
+    "smartContracts": {
+      "iaContract": "Contrat d'ancrage de la logique IA ou d'exécution de fonctions d'apprentissage/prédiction on-chain.",
+      "nftContract": "Standard ERC-721/ERC-1155, pour la frappe des jetons uniques (SMNFT) dont les métadonnées incluent la référence Paper Wallet."
+    },
+    "automationPipeline": {
+      "role": "CI/CD pour la compilation, le déploiement et la frappe des NFTs.",
+      "tools": ["Hardhat/Truffle", "Scripts de déploiement sécurisés"]
+    },
+    "paperWalletModule": {
+      "role": "Génération cryptographique de paires de clés privées/publiques, encodage et intégration sécurisée dans les métadonnées NFT (via IPFS)."
+    }
+  },
+  "securityProtocol": "Destruction de la clé privée de Paper Wallet off-chain après la frappe du NFT ; la sécurité repose sur le support physique/le chiffrement des métadonnées."
+}
