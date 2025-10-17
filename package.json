@@ -1,30 +1,29 @@
 {
-  "name": "bc1oxnodex",
+  "name": "app",
   "version": "1.0.0",
-  "description": "Gateway C_S_3.0 - An AI-driven system for automated management of digital assets on an EVM-compatible blockchain.",
-  "main": "src/index.js",
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Dou20250/bc1oxnodex.git"
   },
-  "keywords": [
-    "ai",
-    "blockchain",
-    "solidity",
-    "nft",
-    "evm"
-  ],
-  "author": "C_S_ape 3.0",
-  "license": "MIT",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/Dou20250/bc1oxnodex/issues"
   },
   "homepage": "https://github.com/Dou20250/bc1oxnodex#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.3"
+  },
   "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
     "express": "^5.1.0"
   }
 }
