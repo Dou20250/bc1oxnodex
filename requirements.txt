@@ -1,0 +1,22 @@
+# Quantum Libraries
+qiskit
+cirq
+pennylane
+
+# Web Framework
+fastapi
+uvicorn
+
+# Task Queue
+celery
+redis
+
+# Orchestration
+apache-airflow
+
+# Database
+psycopg2-binary
+
+# Utilities
+python-dotenv
+pydantic
